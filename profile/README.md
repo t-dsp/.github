@@ -31,6 +31,11 @@ Compact carrier board that connects a TAC5212 audio module and Teensy 4.1 into a
 
 <a href="https://github.com/t-dsp/t-dsp_tac5212_audio_shield_adaptor"><img src="https://t-dsp.github.io/t-dsp_tac5212_audio_shield_adaptor/renders/t-dsp_tac5212_audio_shield_adaptor-3D_blender_th_top_iso.png" width="500" alt="T-DSP TAC5212 Audio Shield Adaptor"></a>
 
+### [T-DSP Software](https://github.com/t-dsp/t-dsp_software)
+Firmware and software for the T-DSP hardware ecosystem. PlatformIO-based mono-repo with one project per board, plus shared libraries and applications. Currently includes a USB Audio class device for the TAC5212 Audio Shield Adaptor (stereo playback, PDM mic + line-in capture, host volume tracking, live monitoring), and a beginner-friendly setup guide for new contributors.
+
+<a href="https://github.com/t-dsp/t-dsp_software"><img src="https://raw.githubusercontent.com/t-dsp/t-dsp_software/master/projects/t-dsp_tac5212_audio_shield_adaptor/docs/tac5212-audio-shield-top.jpg" width="500" alt="T-DSP TAC5212 Audio Shield Adaptor — assembled stack running the firmware"></a>
+
 ## Design Philosophy
 
 - **Modular** -- Codec modules solder onto backplane PCBs like components. Design your own backplane with whatever jacks and connectors your application needs.
